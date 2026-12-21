@@ -1,0 +1,49 @@
+{
+  "username": "Kmaahan",
+  "name": "Pruthvi K",
+  "role": "Java Developer",
+  "location": "Mysuru, Karnataka",
+  "about": "I build Java backends and REST APIs for React apps, use MySQL to store data, and develop AI tools in Python. I am currently exploring Spring Boot, microservices, and Docker. I studied Computer Science at MyCEM (B.E., 2022-2026), where I earned a CGPA of 8.9.",
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Hibernate",
+    "MySQL",
+    "Python",
+    "React",
+    "JavaScript",
+    "MongoDB",
+    "Git",
+    "Docker",
+    "Jenkins",
+    "Linux"
+  ],
+  "projects": [
+    [
+      "Banking Management System",
+      "Open accounts, record deposits and withdrawals, and review transaction history through a menu-driven Java app.",
+      "Java / OOP / File storage"
+    ],
+    [
+      "Voice & web assistant",
+      "Built a voice assistant that remembers earlier messages and calls REST APIs. Hosted the backend on AWS EC2.",
+      "Python / LangChain / AWS"
+    ],
+    [
+      "Mental health chatbot",
+      "Used intent and sentiment analysis to guide responses. Automated builds, tests and deployment with Jenkins.",
+      "Java / NLP / Jenkins"
+    ],
+    [
+      "Tech Nodes",
+      "A shared space for developers to practice React, from their first component to hooks and state management.",
+      "React / JavaScript",
+      "Tech-Nodes"
+    ]
+  ],
+  "links": {
+    "GitHub": "https://github.com/Kmaahan",
+    "LinkedIn": "https://www.linkedin.com/in/pruthvi-k-b85542377",
+    "Email": "mailto:pruthvik340@gmail.com"
+  }
+}
